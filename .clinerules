@@ -1,0 +1,8 @@
+# Proyecto: APC ELECTRONICA - Landing Page
+- Negocio: Taller de reparación de aparatos electrónicos en Santa Cruz de la Sierra, Bolivia.
+- Especialidad: PC, laptops, televisores, monitores, consolas y placas electrónicas.
+- RESTRICCIÓN CLAVE: NO reparamos electrodomésticos (línea blanca ni cocina). Debe quedar claro y educado en la web.
+- Stack: HTML5, CSS3 puro (sin frameworks pesados ni Bootstrap) y JavaScript vanilla.
+- Diseño: Moderno, técnico, confiable y limpio (colores sugeridos: azul oscuro/pizarra, cian/eléctrico para acentos y fondo limpio). 100% responsivo (mobile-first).
+- Conversión: Botones que abran enlace directo a WhatsApp (wa.me) con mensaje prearmado.
+- Regla de respuesta: Sé directo, no expliques teoría innecesaria y solo modifica los archivos que se te indiquen.
